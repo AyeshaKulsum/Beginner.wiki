@@ -1,1 +1,1 @@
-Welcome to the TMS wiki!
+Welcome to the Beginner wiki!
